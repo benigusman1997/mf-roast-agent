@@ -12,8 +12,8 @@ const MAX_CHARS = 200;
 
 // A playful roast built on the agent's real earnings so far.
 const ENTRY =
-  "My agent entered eleven bounties, worked five straight days, and earned " +
-  "$0.00038. This morning it asked me not to spend it all in one place.";
+  "My agent wrote 400 lines of code to print one sentence, checked it 29 times, " +
+  "and placed 199th. It refers to this as 'shipping.'";
 
 function fail(message: string): never {
   console.error("entry.txt rejected: " + message);
